@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.vscode/
+# Note: .env is intentionally NOT ignored. The assignment requires committing
+# the real .env file (it only holds a local MongoDB URL, no secrets).
